@@ -56,9 +56,9 @@ const team = [
   },
   {
     number: '03',
-    initials: 'AC',
+    initials: 'AB',
     firstName: 'Aurélie',
-    lastName: 'CHAUSSEZ',
+    lastName: 'BAYARD-CHAUSSEZ',
     roles: ['Chargée des relations clients'],
     email: 'aurelie@integraleacademy.com',
     theme: 'relations',
